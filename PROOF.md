@@ -28,6 +28,11 @@ If no three points of P are collinear and no four are concyclic, then (A) and (B
   It also starts from the fact that the points lie in a thin annulus about their centroid (step 1).
 - K. Bhowmick, preprint of November 2026, HAL hal-05864246, listed as D > (1/3 + 1/4400)n when only collinear triples are forbidden. We know it only
   from a search result.
+- Puniru, github.com/Puniru01/erdos-1082-note (16 December 2026, on Problem 1082), assuming only that no three points are collinear: D > 0.345n for n ≥ 4 and
+  D > 0.35n for n ≥ 510000. These constants are smaller than 13/36 = 0.3611…, under a weaker hypothesis. The same repository has a working paper that proposes a proof
+  of D ≥ ⌊n/2⌋ for all sufficiently large n, without a value for "sufficiently large", using ideas of Yifei Wang (hexagonmath 2612.02041), and asks for an
+  independent check. **If it is correct, it supersedes the theorem of this note for large n**; what then remains here is an explicit bound for every n ≥ 2 with a
+  short proof and a Lean verification. We learned of this work after the first version of this note and have not checked it.
 - P. Ágoston and K. Bhowmick, arXiv:2611.25148: D ≥ ⌊n/3⌋ + 1, no three collinear.
 - The thread of Problem 98 at erdosproblems.com: D ≥ min(⌊n/2⌋, ⌈(n − 1)/3⌉ + 1) (an argument of D. Weisenberg, in the form quoted by sallerk), and the
   exact values h(n) = n − 2 for 3 ≤ n ≤ 7 (sallerk).
